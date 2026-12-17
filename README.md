@@ -65,3 +65,11 @@ other     tree-sitter · x402
 ```
 
 <sub>Building, research, collaborations: <a href="mailto:paragchoudhary3134@gmail.com">paragchoudhary3134@gmail.com</a></sub>
+
+<br>
+
+<div align="center">
+<img src="./assets/flamel.png" width="260" alt="Pixel art: a figure in a rust-orange robe with a burning dragon skull for a head." />
+
+<samp><b>Bazinga.</b></samp>
+</div>
