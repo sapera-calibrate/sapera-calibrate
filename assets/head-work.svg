@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" role="img" aria-label="Work">
+<rect width="1200" height="72" fill="#0D1117"/>
+<rect width="96" height="72" fill="#FF5F1F"/>
+<text x="48" y="48" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="34" font-weight="700" fill="#0D1117" text-anchor="middle">02</text>
+<text x="120" y="47" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="30" font-weight="700" letter-spacing="5" fill="#F0F6FC">WORK</text>
+<rect x="246" y="34" width="704" height="4" fill="#22D3EE"/>
+<rect x="950" y="26" width="20" height="20" fill="#22D3EE"/>
+<text x="1176" y="42" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" letter-spacing="2" fill="#7D8590" text-anchor="end">BUILT / BUILDING</text>
+<rect y="68" width="1200" height="4" fill="#F0F6FC"/>
+</svg>
