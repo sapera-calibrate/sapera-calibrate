@@ -155,7 +155,7 @@ crypto     ed25519 · blake3 · merkle · tree-sitter · x402
 Building, research, collaborations.
 
 ```text
-site       m1c.vercel.app
+site       https://www.schizorithm.xyz/
 mail       paragchoudhary3134@gmail.com
 x          x.com/m_1m1_c
 linkedin   linkedin.com/in/parag707subreal
