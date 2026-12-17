@@ -1,0 +1,24 @@
+name: streak
+on:
+  schedule:
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+  push:
+    paths: ["scripts/streak.py", ".github/workflows/streak.yml"]
+permissions:
+  contents: write
+concurrency: streak-${{ github.ref }}
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/streak.py "${{ github.repository_owner }}" assets/streak.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: |
+          git add assets/streak.svg
+          git diff --cached --quiet && exit 0
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Update streak"
+          git push

@@ -19,17 +19,21 @@ Right now I am building **StrayInk** and I am CTO at **HomeCRU**. Before that, s
 
 <img src="./assets/head-ongoing.svg" width="100%" alt="Ongoing" />
 
+**StrayInk** · verification for AI agents<br>
+An agent says `done`. Today you take its word. StrayInk turns that claim into something a stranger can check.
+
+- **Claims, not logs.** A log shows the agent called an API. StrayInk checks that the outside system reached the state the agent claims: the row changed, the email went out, the payment settled, the commit landed, the transaction is on-chain.
+- **Receipts.** Each checked claim becomes an Ed25519-signed receipt, batched into a Merkle tree. The format is small in tokens and in bytes, so an agent can hand it to a human or to a sub-agent, and anyone can verify it offline.
+- **A chain of readers.** Everyone who sees a receipt is added to it in order, like commit history. The order of who saw what is part of the record.
+- **Seal & Drift.** Harness files are checked against a signed list before an agent loads them. A drift counter then tracks when the agent steps away from that harness.
+- **Spec before code.** The protocol lives in its own repo. The proof that the spec is enough is a second verifier written from the spec alone.
+- **Paid per call** with x402, so agents can buy verification without an account.
+
 **STROMA** · generative art<br>
 A set of generative artworks where a fungus takes over a host body. One 64-digit hash decides everything. The fungus is not drawn, it is grown: a simulation where tips eat, branch, avoid crowds, fuse, digest the tissue, and fruit through the skin. Each piece is one moment of that life: Latent, Summit, Eruption or Sporulation. The growth engine is pure arithmetic and built to be bit-exact, so the same hash grows the same organism on any machine. p5.js · WebGL · GLSL · my own 256-bit generator, JMAX-256.
 
-**HomeCRU Partner** · Android<br>
-Native app for HomeCRU's service partners. Kotlin · Jetpack Compose · Hilt.
-
-**StrayInk receipts**<br>
-A receipt format for agent work: small in tokens, small in bytes, fast for anyone to verify.
-
-**CruCam sweep mode**<br>
-Mark the first corner by hand, then move the phone to pin the rest of the room.
+**HomeCRU construction planner**<br>
+A model drafts the work plan for a house. The model does not get the last word. The plan becomes a dependency graph and is checked against trade-order rules from real site practice. One broken rule rejects the plan and shows the reason to a human. A second model writes the same rules on its own, and a human settles every point where the two differ.
 
 **schizorithm**<br>
 My site, where the art lives. [schizorithm.xyz](https://www.schizorithm.xyz/)
@@ -71,11 +75,9 @@ My site, where the art lives. [schizorithm.xyz](https://www.schizorithm.xyz/)
 
 <br>
 
+<img src="./assets/streak.svg" width="100%" alt="GitHub contribution record: total contributions, longest streak, current streak." />
+
 <div align="center">
-
-<img src="https://streak-stats.demolab.com?user=sapera-calibrate&hide_border=true&background=0D1117&stroke=30363D&ring=FF5F1F&fire=22D3EE&currStreakLabel=FF5F1F&sideLabels=C9D1D9&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=7D8590" alt="GitHub streak" />
-
-<br><br>
 
 <sub>Open to building, research and collaborations · <a href="mailto:paragchoudhary3134@gmail.com">paragchoudhary3134@gmail.com</a></sub>
 
