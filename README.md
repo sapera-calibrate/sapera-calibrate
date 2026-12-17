@@ -1,19 +1,44 @@
-<img src="./assets/banner.svg" width="100%" alt="Parag / flamel. Founder-engineer. I build systems where trust cannot be assumed. AI agents, cryptography, developer tools. Jaipur, India." />
+<img src="./assets/banner.svg" width="100%" alt="66 6C 61 6D 65 6C. I build systems where trust cannot be assumed. AI agents, cryptography, developer tools." />
 
 <div align="center">
 
-<a href="https://m1c.vercel.app/"><img src="https://img.shields.io/badge/site-m1c.vercel.app-0D1117?style=flat-square&labelColor=0D1117&color=161B22" alt="site" /></a>
+<a href="https://www.schizorithm.xyz/"><img src="https://img.shields.io/badge/site-schizorithm.xyz-0D1117?style=flat-square&labelColor=0D1117&color=161B22" alt="site" /></a>
 <a href="https://x.com/m_1m1_c"><img src="https://img.shields.io/badge/x-@m__1m1__c-0D1117?style=flat-square&labelColor=0D1117&color=161B22&logo=x&logoColor=22D3EE" alt="x" /></a>
-<a href="https://www.linkedin.com/in/parag707subreal/"><img src="https://img.shields.io/badge/linkedin-parag707subreal-0D1117?style=flat-square&labelColor=0D1117&color=161B22" alt="linkedin" /></a>
-<a href="mailto:paragchoudhary3134@gmail.com"><img src="https://img.shields.io/badge/mail-paragchoudhary3134-0D1117?style=flat-square&labelColor=0D1117&color=161B22&logo=gmail&logoColor=FF5F1F" alt="mail" /></a>
+<a href="https://www.linkedin.com/in/parag707subreal/"><img src="https://img.shields.io/badge/linkedin-161B22?style=flat-square" alt="linkedin" /></a>
+<a href="mailto:paragchoudhary3134@gmail.com"><img src="https://img.shields.io/badge/mail-161B22?style=flat-square&logo=gmail&logoColor=FF5F1F" alt="mail" /></a>
 
 </div>
 
 <br>
 
-I'm Parag, a solo founder-engineer in Jaipur. I build the parts of a system that have to hold up when nobody trusts anybody: proof that an AI agent did what it says, the real cost of a code change, a record of work done on a building site, the identity of an image.
+I build the parts of a system that have to hold up when nobody trusts anybody: proof that an AI agent did what it says, the real cost of a code change, a record of work done on a building site, the identity of an image.
 
 Right now I am building **StrayInk** and I am CTO at **HomeCRU**. Before that, security systems and encryption.
+
+<br>
+
+<div align="center">
+<img src="./assets/mindmap.gif" width="100%" alt="One of my artworks drawn as a grid of dots. A black hole moves across it and bends the dots around itself." />
+</div>
+
+<br>
+
+## Ongoing
+
+**STROMA** · generative art<br>
+A set of generative artworks where a fungus takes over a host body. One 64-digit hash decides everything. The fungus is not drawn, it is grown: a simulation where tips eat, branch, avoid crowds, fuse, digest the tissue, and fruit through the skin. Each piece is one moment of that life: Latent, Summit, Eruption or Sporulation. The growth engine is pure arithmetic and built to be bit-exact, so the same hash grows the same organism on any machine. p5.js · WebGL · GLSL · my own 256-bit generator, JMAX-256.
+
+**HomeCRU Partner** · Android<br>
+Native app for HomeCRU's service partners. Kotlin · Jetpack Compose · Hilt.
+
+**StrayInk receipts**<br>
+A receipt format for agent work: small in tokens, small in bytes, fast for anyone to verify.
+
+**CruCam sweep mode**<br>
+Mark the first corner by hand, then move the phone to pin the rest of the room.
+
+**schizorithm**<br>
+My site, where the art lives. [schizorithm.xyz](https://www.schizorithm.xyz/)
 
 <br>
 
@@ -22,15 +47,13 @@ Right now I am building **StrayInk** and I am CTO at **HomeCRU**. Before that, s
 | | What it is | Built with |
 | :-- | :-- | :-- |
 | **StrayInk**<br><sub>building</sub> | Verification layer for AI agent execution. An agent says `done`; StrayInk turns that claim into a signed, Merkle-batched receipt that anyone can check without trusting the agent or its vendor. | Python · FastAPI · TypeScript · Ed25519 · x402 |
-| **HomeCRU**<br><sub>CTO · pilot, Jaipur</sub> | Construction management for real crews on real sites. Attendance by supervisor, camera and GPS. Work plans built from a trade-order rule graph. Stage-paid escrow. | React Native · Expo · Supabase · Razorpay · LLM planning |
+| **HomeCRU**<br><sub>CTO · pilot</sub> | Construction management for real crews on real sites. Attendance by supervisor, camera and GPS. Work plans built from a trade-order rule graph. Stage-paid escrow. | React Native · Expo · Supabase · Razorpay · LLM planning |
 | **CruCam**<br><sub>HomeCRU</sub> | Android app for rough on-site room measurement with the ARCore Depth API. | Kotlin · ARCore |
 | **Economic Diff Engine**<br><sub>building</sub> | GitHub App that reads a pull request, finds paid LLM calls, posts the cost per call, and flags unbounded loops around them. | Python · tree-sitter |
 | **SaneSwarm**<br><sub>research</sub> | Drone swarm framework with chaotic routing. At 75% band jamming it keeps 0% dead links, where fixed routing loses about 60%. Python and Rust match byte for byte. | Python · Rust · fixed-point PWLCM |
 | **OpticalSiphon / Fraktl** | Brand protection for indie designers. A 384-bit perceptual image hash, marketplace crawling, and takedown drafts. Agent-callable on Base, paid per call with x402. | Python · TypeScript · ERC-8004 · Base |
 | **ETCH160 / PRISM**<br><sub>hackathon</sub> | 160-bit content hash with an on-chain provenance registry and ZK proofs. Built for a SuperRare hackathon. | Solidity · Cairo · circom / Groth16 · The Graph |
 | **FlamelFusion**<br><sub>research</sub> | Key-based watermark for AI-generated images, spread across the Fourier domain so it survives crops and upscales. | Python |
-
-I also build client systems: tender-tracking tools, client portals, and animated marketing sites.
 
 <br>
 
@@ -47,28 +70,6 @@ I also build client systems: tender-tracking tools, client portals, and animated
 
 <sub><b>INFRA & TOOLS</b></sub><br>
 <img src="https://skillicons.dev/icons?i=docker,githubactions,vercel,git,linux&theme=dark" alt="Docker, GitHub Actions, Vercel, Git, Linux" />
-
-<br>
-
-## What I know well
-
-| Area | Used in |
-| :-- | :-- |
-| **Signatures & hashing**: Ed25519, BLAKE3, Merkle trees, audit packs | StrayInk, ETCH160 |
-| **Perceptual hashing**: pHash, dHash, SimHash, multi-lane image fingerprints | OpticalSiphon, Fraktl |
-| **Agent payments & identity**: x402, ERC-8004, MCP | StrayInk, OpticalSiphon |
-| **Static analysis**: tree-sitter, cost bounds with interval arithmetic | Economic Diff Engine |
-| **Chaotic maps & fixed-point math**: PWLCM in Q16.16, cross-language parity | SaneSwarm |
-| **Zero-knowledge & on-chain**: circom, Groth16, Solidity, Cairo, subgraphs | ETCH160 |
-| **Signal & image**: Fourier-domain watermarks, steganography | FlamelFusion |
-| **Mobile AR**: ARCore Depth API, back-projection, depth sampling | CruCam |
-| **LLM pipelines**: deterministic rule checks around model output | HomeCRU planner |
-
-<br>
-
-## Outside the terminal
-
-I make generative art: mechanical-organic figures, opened heads, saturated colour. The figure in the banner is one of mine. More at [m1c.vercel.app](https://m1c.vercel.app/).
 
 <br>
 
