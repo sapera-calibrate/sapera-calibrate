@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" role="img" aria-label="Timeline: money moves, work is visible, work is accepted, memory. HomeCRU records the interval between money and acceptance.">
+<defs><pattern id="h" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#22D3EE" stroke-width="1.5" opacity=".55"/></pattern></defs>
+<rect width="1200" height="250" rx="14" fill="#0B0E13"/><rect x=".5" y=".5" width="1199" height="249" rx="14" fill="none" stroke="#263040"/>
+<rect x="120" y="102" width="640" height="32" fill="url(#h)"/>
+<line x1="60" y1="118" x2="1140" y2="118" stroke="#263040" stroke-width="1.5"/>
+<text x="440" y="84" font-size="13" fill="#22D3EE" text-anchor="middle" letter-spacing="2">THE INTERVAL · HomeCRU RECORDS THIS</text>
+<line x1="120" y1="96" x2="120" y2="140" stroke="#FF5F1F" stroke-width="2"/>
+<text x="120" y="166" font-size="15" fill="#C9D1D9" text-anchor="middle" font-weight="700">money moves</text>
+<text x="120" y="186" font-size="12" fill="#6B7685" text-anchor="middle">t0</text>
+<line x1="440" y1="96" x2="440" y2="140" stroke="#C9D1D9" stroke-width="2"/>
+<text x="440" y="166" font-size="15" fill="#C9D1D9" text-anchor="middle" font-weight="700">work is visible</text>
+<text x="440" y="186" font-size="12" fill="#6B7685" text-anchor="middle">t1</text>
+<line x1="760" y1="96" x2="760" y2="140" stroke="#FF5F1F" stroke-width="2"/>
+<text x="760" y="166" font-size="15" fill="#C9D1D9" text-anchor="middle" font-weight="700">work is accepted</text>
+<text x="760" y="186" font-size="12" fill="#6B7685" text-anchor="middle">t2</text>
+<line x1="1080" y1="96" x2="1080" y2="140" stroke="#C9D1D9" stroke-width="2"/>
+<text x="1080" y="166" font-size="15" fill="#C9D1D9" text-anchor="middle" font-weight="700">memory</text>
+<text x="1080" y="186" font-size="12" fill="#6B7685" text-anchor="middle">t3</text>
+<text x="200" y="123" font-size="12" fill="#0B0E13" stroke="#0B0E13" stroke-width="6" text-anchor="middle">attendance</text>
+<text x="200" y="123" font-size="12" fill="#C9D1D9" text-anchor="middle">attendance</text>
+<text x="360" y="123" font-size="12" fill="#0B0E13" stroke="#0B0E13" stroke-width="6" text-anchor="middle">planning</text>
+<text x="360" y="123" font-size="12" fill="#C9D1D9" text-anchor="middle">planning</text>
+<text x="520" y="123" font-size="12" fill="#0B0E13" stroke="#0B0E13" stroke-width="6" text-anchor="middle">payment</text>
+<text x="520" y="123" font-size="12" fill="#C9D1D9" text-anchor="middle">payment</text>
+<text x="680" y="123" font-size="12" fill="#0B0E13" stroke="#0B0E13" stroke-width="6" text-anchor="middle">record</text>
+<text x="680" y="123" font-size="12" fill="#C9D1D9" text-anchor="middle">record</text>
+</svg>
