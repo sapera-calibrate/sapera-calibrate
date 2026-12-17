@@ -17,13 +17,7 @@ Right now I am building **StrayInk** and I am CTO at **HomeCRU**. Before that, s
 
 <br>
 
-<div align="center">
-<img src="./assets/mindmap.gif" width="100%" alt="One of my artworks drawn as a grid of dots. A black hole moves across it and bends the dots around itself." />
-</div>
-
-<br>
-
-## Ongoing
+<img src="./assets/head-ongoing.svg" width="100%" alt="Ongoing" />
 
 **STROMA** · generative art<br>
 A set of generative artworks where a fungus takes over a host body. One 64-digit hash decides everything. The fungus is not drawn, it is grown: a simulation where tips eat, branch, avoid crowds, fuse, digest the tissue, and fruit through the skin. Each piece is one moment of that life: Latent, Summit, Eruption or Sporulation. The growth engine is pure arithmetic and built to be bit-exact, so the same hash grows the same organism on any machine. p5.js · WebGL · GLSL · my own 256-bit generator, JMAX-256.
@@ -42,7 +36,7 @@ My site, where the art lives. [schizorithm.xyz](https://www.schizorithm.xyz/)
 
 <br>
 
-## Work
+<img src="./assets/head-work.svg" width="100%" alt="Work" />
 
 | | What it is | Built with |
 | :-- | :-- | :-- |
@@ -57,7 +51,7 @@ My site, where the art lives. [schizorithm.xyz](https://www.schizorithm.xyz/)
 
 <br>
 
-## Stack
+<img src="./assets/head-stack.svg" width="100%" alt="Stack" />
 
 <sub><b>LANGUAGES</b></sub><br>
 <img src="https://skillicons.dev/icons?i=py,ts,js,rust,kotlin,solidity,html,css&theme=dark" alt="Python, TypeScript, JavaScript, Rust, Kotlin, Solidity, HTML, CSS" />
@@ -70,6 +64,10 @@ My site, where the art lives. [schizorithm.xyz](https://www.schizorithm.xyz/)
 
 <sub><b>INFRA & TOOLS</b></sub><br>
 <img src="https://skillicons.dev/icons?i=docker,githubactions,vercel,git,linux&theme=dark" alt="Docker, GitHub Actions, Vercel, Git, Linux" />
+
+<br>
+
+<img src="./assets/rule.svg" width="100%" alt="" />
 
 <br>
 
